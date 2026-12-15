@@ -406,6 +406,7 @@
             <p>Arriba a la derecha, <span class="boton-ui">Ver página</span> abre la página en el sitio para controlar cómo quedó.</p>
             <div class="nota">
                 <p><strong>Plantilla (con candado):</strong> algunas páginas tienen una sección marcada como «Plantilla». Es un molde que está siempre oculto y no se puede borrar: se clona para crear secciones nuevas con la estructura ya armada.</p>
+                <p><strong>Maestro principal:</strong> en Clases semanales y en Cursos y Retiros, la sección que presenta a quien enseña figura siempre con este nombre en el listado. En el sitio se ve el nombre de la persona. Para cambiarla, tocá <span class="boton-ui">Editar</span> y elegí otro maestr@ de <a href="#datos-recurrentes">Datos recurrentes</a>, o escribí ahí mismo el nombre, el texto y la imagen.</p>
                 <p><strong>Fichas gratuitas de otras páginas:</strong> en la página Gratis hay una sección que se arma sola con las fichas de Clases semanales y Cursos y Retiros que tienen tildado «Gratuito». No se edita: para cambiarla, editá esas fichas en su página.</p>
             </div>
         </div>
@@ -681,7 +682,7 @@
             </p>
             <x-manual-figura archivo="datos-recurrentes" pie="Las tres listas: Maestr@s, Lugares y Precios." />
             <ul>
-                <li><strong>Maestr@s:</strong> con <span class="boton-ui">Editar</span> les cargás una descripción y una foto, que se ven al tocar su nombre en la ficha de clase y en las secciones que los usan (Maestro / persona, Texto con imagen y el Maestro de las landings). Si una de esas secciones elige un maestr@ sin foto, se publica sin foto.</li>
+                <li><strong>Maestr@s:</strong> con <span class="boton-ui">Editar</span> les cargás una descripción y una foto, que se ven al tocar su nombre en la ficha de clase y en las secciones que los usan (Maestro principal, Maestro / persona, Texto con imagen y el Maestro de las landings). Si una de esas secciones elige un maestr@ sin foto, se publica sin foto.</li>
                 <li><strong>Lugares:</strong> escribí la dirección tal como querés que se lea.</li>
                 <li><strong>Precios:</strong> escribilo tal como querés que se lea (por ejemplo «$5.000 (Bono 4 clases $15.000)»).</li>
             </ul>
